@@ -4,7 +4,7 @@
 
 **Junior security analyst focused on blue team operations, threat detection, and incident response.**
 
-[![Projects](https://img.shields.io/badge/Projects-1-0d1117?style=for-the-badge&labelColor=238636&color=0d1117)](.)
+[![Projects](https://img.shields.io/badge/Projects-2-0d1117?style=for-the-badge&labelColor=238636&color=0d1117)](.)
 [![Labs](https://img.shields.io/badge/Labs-1-0d1117?style=for-the-badge&labelColor=f0883e&color=0d1117)](.)
 [![Domains](https://img.shields.io/badge/Domains-3-0d1117?style=for-the-badge&labelColor=1f6feb&color=0d1117)](.)
 [![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-Referenced-0d1117?style=for-the-badge&labelColor=da3633&color=0d1117)](https://attack.mitre.org/)
@@ -120,6 +120,31 @@ A phishing email led a victim to a spoofed Adobe installer page that abused the 
 </tr>
 </table>
 
+### 🟢 Network Detection & Traffic Analysis
+
+<table>
+<tr>
+<td width="60%">
+
+#### [Nmap SYN Scan Detection — Network Reconnaissance Investigation](./projects/nmap-synscan-detection/)
+
+Captured and manually triaged a TCP SYN scan against a lab target at the packet level — no IDS/IPS deployed — fingerprinting the scan via TCP flag behavior and timing, cross-validating findings against Nmap tool output, and documenting the results as a SOC incident report.
+
+**Artifacts:** Packet Capture (.pcap) · Nmap Output · SOC Incident Report
+
+</td>
+<td width="40%" align="center">
+
+![](https://img.shields.io/badge/-Packet%20Analysis-238636?style=flat-square)
+![](https://img.shields.io/badge/-Alert%20Triage-238636?style=flat-square)
+![](https://img.shields.io/badge/-Wireshark-238636?style=flat-square)
+![](https://img.shields.io/badge/-Scapy-238636?style=flat-square)
+
+**Status:** `Complete`
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -166,7 +191,7 @@ Built a self-hosted SIEM from scratch (Elasticsearch/Kibana, hand-configured —
 
 | Framework | Applied In |
 |---|---|
-| [MITRE ATT&CK](https://attack.mitre.org/) | Emotet Epoch 4 — App Installer Phishing Investigation; SOC Home Lab (T1021.006, T1003.001) |
+| [MITRE ATT&CK](https://attack.mitre.org/) | Emotet Epoch 4 — App Installer Phishing Investigation; SOC Home Lab (T1021.006, T1003.001); Nmap SYN Scan Detection (T1046) |
 <!-- | [NIST Cybersecurity Framework (CSF)](https://www.nist.gov/cyberframework) | [Project name(s)] |
 | [NIST SP 800-61 Rev. 2](https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final) — Incident Handling | Emotet Epoch 4 — App Installer Phishing Investigation |
 | [OWASP](https://owasp.org) | [Project name(s)] |
@@ -186,9 +211,14 @@ portfolio/
 │       ├── incident_report.md  ← Condensed detection/attack simulation writeup
 │       └── screenshots/
 └── projects/
-    └── emotet-epoch4-appinstaller/
+    ├── emotet-epoch4-appinstaller/
+    │   ├── readme.md          ← Project overview
+    │   ├── report.md          ← Full technical report
+    │   └── screenshots/
+    └── nmap-synscan-detection/
         ├── readme.md          ← Project overview
-        ├── report.md          ← Full technical report
+        ├── report.md          ← Full SOC incident report
+        ├── captures/
         └── screenshots/
 ```
 
