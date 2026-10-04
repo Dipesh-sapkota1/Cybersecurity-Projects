@@ -4,9 +4,9 @@
 
 **Junior security analyst focused on blue team operations, threat detection, and incident response.**
 
-[![Projects](https://img.shields.io/badge/Projects-2-0d1117?style=for-the-badge&labelColor=238636&color=0d1117)](.)
+[![Projects](https://img.shields.io/badge/Projects-3-0d1117?style=for-the-badge&labelColor=238636&color=0d1117)](.)
 [![Labs](https://img.shields.io/badge/Labs-1-0d1117?style=for-the-badge&labelColor=f0883e&color=0d1117)](.)
-[![Domains](https://img.shields.io/badge/Domains-3-0d1117?style=for-the-badge&labelColor=1f6feb&color=0d1117)](.)
+[![Domains](https://img.shields.io/badge/Domains-4-0d1117?style=for-the-badge&labelColor=1f6feb&color=0d1117)](.)
 [![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-Referenced-0d1117?style=for-the-badge&labelColor=da3633&color=0d1117)](https://attack.mitre.org/)
 [![NIST](https://img.shields.io/badge/NIST%20Frameworks-Referenced-0d1117?style=for-the-badge&labelColor=8957e5&color=0d1117)](https://www.nist.gov/cyberframework)
 
@@ -48,7 +48,7 @@ I document everything as if it were a real investigation — because the habit m
 | **Adversary Emulation** | MITRE ATT&CK-mapped attack simulation (Atomic Red Team) |
 | **OSINT** | Passive recon, IP/domain pivoting, threat intel enrichment |
 | **Malware Analysis** | Static analysis, dynamic sandbox analysis |
-| **Scripting** | Python, Bash (automation, parsing, IOC extraction) |
+| **Scripting & Automation** | Python (`re`, `requests`), Bash — log parsing, API enrichment, IOC extraction, automated reporting |
 | **Reporting** | Case documentation, executive summaries, IOC tables |
 
 ---
@@ -61,7 +61,7 @@ I document everything as if it were a real investigation — because the habit m
 | **Network Analysis** | Wireshark, Zeek, Suricata, tcpdump |
 | **Endpoint & Forensics** | Volatility, Autopsy, FTK Imager, Sysinternals Suite (Sysmon, ProcDump) |
 | **Attack Simulation** | Atomic Red Team, Evil-WinRM |
-| **Threat Intel** | VirusTotal, AlienVault OTX, MISP, Shodan |
+| **Threat Intel** | VirusTotal, AlienVault OTX, AbuseIPDB, MISP, Shodan |
 | **Vulnerability & Scanning** | Nmap, Nessus, OpenVAS |
 | **Operating Systems** | Kali Linux, Ubuntu Server, Windows Server 2019, Windows 10/11 |
 | **Virtualization** | VMware Workstation Pro, VirtualBox |
@@ -146,6 +146,32 @@ Captured and manually triaged a TCP SYN scan against a lab target at the packet 
 </tr>
 </table>
 
+### 🟡 Security Automation & Scripting
+
+<table>
+<tr>
+<td width="60%">
+
+#### [Automated Log Analyzer — Python Log Parsing & AbuseIPDB Enrichment](./tools/log_analyzer/)
+
+A Python tool that parses web server access logs with regex, profiles every client IP by request volume, paths, and status codes, enriches busy IPs against the AbuseIPDB API, and writes a `MALICIOUS` / `CLEAN` verdict report in CSV and JSON. Includes an offline demo mode that simulates threat intel responses to show normal vs. malicious output.
+
+**Artifacts:** Python Script · Offline Test/Demo · Sample CSV & JSON Reports · README
+
+</td>
+<td width="40%" align="center">
+
+![](https://img.shields.io/badge/-Python-d29922?style=flat-square)
+![](https://img.shields.io/badge/-Log%20Analysis-d29922?style=flat-square)
+![](https://img.shields.io/badge/-Threat%20Intel%20Enrichment-d29922?style=flat-square)
+![](https://img.shields.io/badge/-AbuseIPDB%20API-d29922?style=flat-square)
+
+**Status:** `Complete`
+
+</td>
+</tr>
+</table>
+
 ---
 
 ## Featured Labs
@@ -210,31 +236,38 @@ portfolio/
 │       ├── report.md           ← Full build report (setup, config, troubleshooting)
 │       ├── incident_report.md  ← Condensed detection/attack simulation writeup
 │       └── screenshots/
-└── projects/
-    ├── emotet-epoch4-appinstaller/
-    │   ├── readme.md          ← Project overview
-    │   ├── report.md          ← Full technical report
-    │   └── screenshots/
-    └── nmap-synscan-detection/
-        ├── readme.md          ← Project overview
-        ├── report.md          ← Full SOC incident report
-        ├── captures/
-        └── screenshots/
+├── projects/
+│   ├── emotet-epoch4-appinstaller/
+│   │   ├── readme.md          ← Project overview
+│   │   ├── report.md          ← Full technical report
+│   │   └── screenshots/
+│   └── nmap-synscan-detection/
+│       ├── readme.md          ← Project overview
+│       ├── SOC_Incident_Report.md  ← Full SOC incident report
+│       ├── captures/
+│       └── screenshots/
+└── tools/
+    └── log_analyzer/
+        ├── README.md          ← Tool overview and run instructions
+        ├── log_analyzer.py    ← Main tool
+        ├── test_report.py     ← Offline demo/test
+        ├── sample_access.log
+        └── report/            ← Sample CSV/JSON output
 ```
 
-> Start with any project or lab's `readme.md` before opening the technical documents.
+> Start with any project, lab, or tool's `readme.md` before opening the technical documents.
 
 ---
 
 ## How to Navigate This Repo
 
-Every project and lab directory contains its own `readme.md` that explains:
+Every project, lab, and tool directory contains its own `readme.md` that explains:
 - What the project/lab is and why it was built
 - The scenario or context (company, threat, environment)
 - The framework or methodology applied
 - A guide to reading the files in that directory
 
-**Projects** are investigation-style deliverables (e.g. incident analysis from provided evidence). **Labs** are infrastructure-build exercises — standing up tooling, instrumenting systems, and building detection from scratch.
+**Projects** are investigation-style deliverables (e.g. incident analysis from provided evidence). **Labs** are infrastructure-build exercises — standing up tooling, instrumenting systems, and building detection from scratch. **Tools** are standalone scripts that automate analyst workflows (see `tools/log_analyzer/`).
 
 ---
 

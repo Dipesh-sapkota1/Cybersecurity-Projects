@@ -1,0 +1,116 @@
+[
+    {
+        "ip": "192.0.2.10",
+        "path": [
+            "GET/",
+            "GET/about",
+            "GET/products",
+            "GET/contact",
+            "GET/",
+            "GET/blog"
+        ],
+        "status": [
+            "200",
+            "200",
+            "200",
+            "200",
+            "200",
+            "200"
+        ],
+        "request": 6,
+        "score": 0,
+        "verdict": false
+    },
+    {
+        "ip": "192.0.2.25",
+        "path": [
+            "GET/",
+            "GET/products",
+            "GET/cart",
+            "GET/checkout",
+            "GET/"
+        ],
+        "status": [
+            "200",
+            "200",
+            "200",
+            "200",
+            "200"
+        ],
+        "request": 5,
+        "score": 3,
+        "verdict": false
+    },
+    {
+        "ip": "203.0.113.45",
+        "path": [
+            "GET/admin",
+            "GET/wp-admin",
+            "GET/.env",
+            "GET/.env",
+            "GET/.env",
+            "POST/login",
+            "POST/login",
+            "POST/login",
+            "POST/login",
+            "POST/login"
+        ],
+        "status": [
+            "403",
+            "404",
+            "404",
+            "404",
+            "404",
+            "401",
+            "401",
+            "401",
+            "401",
+            "401"
+        ],
+        "request": 10,
+        "score": 100,
+        "verdict": true
+    },
+    {
+        "ip": "198.51.100.23",
+        "path": [
+            "GET/wp-login.php",
+            "GET/xmlrpc.php",
+            "GET/wp-admin",
+            "GET/phpmyadmin",
+            "GET/.git/config",
+            "GET/backup.zip"
+        ],
+        "status": [
+            "404",
+            "404",
+            "404",
+            "404",
+            "404",
+            "404"
+        ],
+        "request": 6,
+        "score": 87,
+        "verdict": true
+    },
+    {
+        "ip": "198.51.100.77",
+        "path": [
+            "GET/",
+            "GET/login",
+            "GET/login",
+            "GET/admin",
+            "GET/robots.txt"
+        ],
+        "status": [
+            "200",
+            "200",
+            "200",
+            "200",
+            "200"
+        ],
+        "request": 5,
+        "score": 50,
+        "verdict": true
+    }
+]
