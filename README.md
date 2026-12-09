@@ -4,9 +4,9 @@
 
 **Junior security analyst focused on blue team operations, threat detection, and incident response.**
 
-[![Projects](https://img.shields.io/badge/Projects-3-0d1117?style=for-the-badge&labelColor=238636&color=0d1117)](.)
+[![Projects](https://img.shields.io/badge/Projects-4-0d1117?style=for-the-badge&labelColor=238636&color=0d1117)](.)
 [![Labs](https://img.shields.io/badge/Labs-1-0d1117?style=for-the-badge&labelColor=f0883e&color=0d1117)](.)
-[![Domains](https://img.shields.io/badge/Domains-4-0d1117?style=for-the-badge&labelColor=1f6feb&color=0d1117)](.)
+[![Domains](https://img.shields.io/badge/Domains-5-0d1117?style=for-the-badge&labelColor=1f6feb&color=0d1117)](.)
 [![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-Referenced-0d1117?style=for-the-badge&labelColor=da3633&color=0d1117)](https://attack.mitre.org/)
 [![NIST](https://img.shields.io/badge/NIST%20Frameworks-Referenced-0d1117?style=for-the-badge&labelColor=8957e5&color=0d1117)](https://www.nist.gov/cyberframework)
 
@@ -46,6 +46,7 @@ I document everything as if it were a real investigation — because the habit m
 | **Detection Engineering** | Custom KQL detection rules, log correlation, SIEM dashboarding |
 | **SIEM Administration** | Manual Elastic Stack deployment — authentication, TLS, log forwarding pipelines |
 | **Adversary Emulation** | MITRE ATT&CK-mapped attack simulation (Atomic Red Team) |
+| **Threat Intelligence** | Threat actor research, MITRE ATT&CK mapping, Navigator layers, IOC curation and confidence rating, intelligence reporting |
 | **OSINT** | Passive recon, IP/domain pivoting, threat intel enrichment |
 | **Malware Analysis** | Static analysis, dynamic sandbox analysis |
 | **Scripting & Automation** | Python (`re`, `requests`), Bash — log parsing, API enrichment, IOC extraction, automated reporting |
@@ -61,7 +62,7 @@ I document everything as if it were a real investigation — because the habit m
 | **Network Analysis** | Wireshark, Zeek, Suricata, tcpdump |
 | **Endpoint & Forensics** | Volatility, Autopsy, FTK Imager, Sysinternals Suite (Sysmon, ProcDump) |
 | **Attack Simulation** | Atomic Red Team, Evil-WinRM |
-| **Threat Intel** | VirusTotal, AlienVault OTX, AbuseIPDB, MISP, Shodan |
+| **Threat Intel** | VirusTotal, AlienVault OTX, AbuseIPDB, MISP, Shodan, MITRE ATT&CK Navigator |
 | **Vulnerability & Scanning** | Nmap, Nessus, OpenVAS |
 | **Operating Systems** | Kali Linux, Ubuntu Server, Windows Server 2019, Windows 10/11 |
 | **Virtualization** | VMware Workstation Pro, VirtualBox |
@@ -113,6 +114,32 @@ A phishing email led a victim to a spoofed Adobe installer page that abused the 
 ![](https://img.shields.io/badge/-Network%20Traffic%20Analysis-da3633?style=flat-square)
 ![](https://img.shields.io/badge/-IOC%20Extraction-da3633?style=flat-square)
 ![](https://img.shields.io/badge/-Wireshark-da3633?style=flat-square)
+
+**Status:** `Complete`
+
+</td>
+</tr>
+</table>
+
+### 🟣 Threat Intelligence
+
+<table>
+<tr>
+<td width="60%">
+
+#### [LockBit 3.0 — Ransomware Threat Intelligence Report](./projects/lockbit3-threat-intel-report/)
+
+Researched the LockBit 3.0 (LockBit Black) ransomware-as-a-service operation from public sources, mapped 21 techniques from the joint FBI/CISA advisory to MITRE ATT&CK with source-based confidence ratings, curated 64 indicators of compromise, and wrote a 2-page threat intelligence report with detection and mitigation recommendations.
+
+**Artifacts:** Threat Intelligence Report (PDF/MD) · MITRE ATT&CK Navigator Layer (JSON) · IOC List (CSV)
+
+</td>
+<td width="40%" align="center">
+
+![](https://img.shields.io/badge/-Threat%20Intelligence-8957e5?style=flat-square)
+![](https://img.shields.io/badge/-MITRE%20ATT%26CK%20Mapping-8957e5?style=flat-square)
+![](https://img.shields.io/badge/-IOC%20Curation-8957e5?style=flat-square)
+![](https://img.shields.io/badge/-ATT%26CK%20Navigator-8957e5?style=flat-square)
 
 **Status:** `Complete`
 
@@ -217,7 +244,7 @@ Built a self-hosted SIEM from scratch (Elasticsearch/Kibana, hand-configured —
 
 | Framework | Applied In |
 |---|---|
-| [MITRE ATT&CK](https://attack.mitre.org/) | Emotet Epoch 4 — App Installer Phishing Investigation; SOC Home Lab (T1021.006, T1003.001); Nmap SYN Scan Detection (T1046) |
+| [MITRE ATT&CK](https://attack.mitre.org/) | Emotet Epoch 4 — App Installer Phishing Investigation; LockBit 3.0 — Ransomware Threat Intelligence Report (21 techniques); SOC Home Lab (T1021.006, T1003.001); Nmap SYN Scan Detection (T1046) |
 <!-- | [NIST Cybersecurity Framework (CSF)](https://www.nist.gov/cyberframework) | [Project name(s)] |
 | [NIST SP 800-61 Rev. 2](https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final) — Incident Handling | Emotet Epoch 4 — App Installer Phishing Investigation |
 | [OWASP](https://owasp.org) | [Project name(s)] |
@@ -240,6 +267,12 @@ portfolio/
 │   ├── emotet-epoch4-appinstaller/
 │   │   ├── readme.md          ← Project overview
 │   │   ├── report.md          ← Full technical report
+│   │   └── screenshots/
+│   ├── lockbit3-threat-intel-report/
+│   │   ├── readme.md          ← Project overview
+│   │   ├── report.md          ← Full threat intelligence report (+ report.pdf)
+│   │   ├── attack-navigator/  ← MITRE ATT&CK Navigator layer (layer.json)
+│   │   ├── iocs/              ← IOC list (iocs.csv)
 │   │   └── screenshots/
 │   └── nmap-synscan-detection/
 │       ├── readme.md          ← Project overview

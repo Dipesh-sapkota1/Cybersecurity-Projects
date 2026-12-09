@@ -1,0 +1,65 @@
+type,value,description,source,first_seen,confidence
+command_line,`-del`,Self-delete option,CISA AA23-075A,2023-03 (advisory 'current as of' date),High
+command_line,`-gdel`,Removes the group policy changes LockBit made,CISA AA23-075A,2023-03 (advisory 'current as of' date),High
+command_line,`-gspd`,Spreads laterally via group policy,CISA AA23-075A,2023-03 (advisory 'current as of' date),High
+command_line,`-pass <32-character value>`,Required password to launch; wrong password means no execution,CISA AA23-075A,2023-03 (advisory 'current as of' date),High
+command_line,-path <file or folder>,Encrypts only the given file or folder,CISA AA23-075A,2023-03 (advisory 'current as of' date),High
+command_line,`-psex`,Spreads laterally via admin shares,CISA AA23-075A,2023-03 (advisory 'current as of' date),High
+command_line,`-safe`,Reboots the host into Safe Mode,CISA AA23-075A,2023-03 (advisory 'current as of' date),High
+command_line,`-wall`,Sets the LockBit wallpaper and prints the ransom note,CISA AA23-075A,2023-03 (advisory 'current as of' date),High
+mutex,Global\<MD4 hash of machine GUID>,Created at run time so only one instance runs per host,CISA AA23-075A,2023-03 (advisory 'current as of' date),High
+process_cmdline,C:\Windows\System32\dllhost.exe /Processid:{3E5FC7F9-9A51-4367-9063-A120244FBEC7},UAC bypass through an elevated COM interface; dllhost.exe runs at high integrity,CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+wmi_query,select * from Win32_ShadowCopy (then DeleteInstance),Finds and deletes Volume Shadow Copies,CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+command_line,bcdedit /set {current} safeboot network,Safe Mode with Networking reboot (Vista and newer),CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+command_line,bcdedit /deletevalue {current} safeboot,Removes the Safe Mode reboot setting (Vista and newer),CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+command_line,bootcfg /raw /a /safeboot:network /id 1,Safe Mode with Networking reboot (pre-Vista),CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+file_name,<Ransomware ID>.README.txt,Ransom note file name,CISA AA23-075A,2023-03 (advisory 'current as of' date),High
+file_path,ADMIN$\Temp\<LockBit 3.0 filename>.exe,Location where the payload is staged,CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+file_path,%SystemRoot%\Temp\<LockBit 3.0 filename>.exe,Location where the payload is staged,CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+file_path,\\<domain>\sysvol\<domain>\scripts\<LockBit 3.0 filename>.exe,Payload location on a domain controller,CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+file_path,C:\ProgramData\<malware extension>.ico,Icon file used for encrypted files,CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+file_path,C:\ProgramData\<malware extension>.bmp,Wallpaper image dropped after encryption,CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+registry_key,"HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon: AutoAdminLogon=1 (plus DefaultUserName, DefaultDomainName, DefaultPassword)",Enables automatic logon for persistence and privilege escalation,CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+registry_key,HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\WINEVT\Channels\*: Enabled=0,Disables Windows event log channels,CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+registry_key,HKLM\SOFTWARE\Policies\Microsoft\Windows Defender: DisableAntiSpyware=1 (and real-time protection values),Disables Microsoft Defender through policy,CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+registry_key,HKLM\SOFTWARE\Policies\Microsoft\Windows\System: EnableSmartScreen=0,Disables SmartScreen,CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+registry_key,HKLM\SOFTWARE\Policies\Microsoft\WindowsFirewall\DomainProfile and StandardProfile: EnableFirewall=0,Disables the Windows firewall,CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+registry_key,HKCU\Control Panel\Desktop\WallPaper,Points the wallpaper at the dropped .bmp file,CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+registry_key,HKCR\.<malware extension>\DefaultIcon,Associates the LockBit icon with encrypted files,CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+registry_key,SOFTWARE\Policies\Microsoft\Windows\OOBE: DisablePrivacyExperience=0,Changed during infection,CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+file_name,NetworkShares.xml,Group Policy XML artifact created during infection,CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+file_name,Services.xml,Group Policy XML that stops and disables services (for example SQL Server) on AD hosts,CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+file_name,Registry.pol,"Group Policy file that changes refresh time and disables SmartScreen, Defender and firewall",CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+service_name,"vss, sql, svc$, memtas, mepocs, sophos, veeam, backup, GxVss, GxBlr, GxFWD, GxCVD, GxCIMgr, msexchange","Services LockBit stops before encrypting (backup, database, security)",CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+process_name,"sql, oracle, ocssd, dbsnmp, encsvc, excel, msaccess, outlook, winword, firefox, thunderbird, steam (partial list)",Processes LockBit terminates so files are not locked during encryption,CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+domain,premiumize[.]com,"Anonymous file-sharing site used to exfiltrate data before encryption; legitimate service, expect false positives",CISA AA23-075A,2023-03 (advisory 'current as of' date),Low
+domain,anonfiles[.]com,"Anonymous file-sharing site used to exfiltrate data before encryption; legitimate service, expect false positives",CISA AA23-075A,2023-03 (advisory 'current as of' date),Low
+domain,sendspace[.]com,"Anonymous file-sharing site used to exfiltrate data before encryption; legitimate service, expect false positives",CISA AA23-075A,2023-03 (advisory 'current as of' date),Low
+domain,fex[.]net,"Anonymous file-sharing site used to exfiltrate data before encryption; legitimate service, expect false positives",CISA AA23-075A,2023-03 (advisory 'current as of' date),Low
+domain,transfer[.]sh,"Anonymous file-sharing site used to exfiltrate data before encryption; legitimate service, expect false positives",CISA AA23-075A,2023-03 (advisory 'current as of' date),Low
+domain,send.exploit[.]in,"Anonymous file-sharing site used to exfiltrate data before encryption; legitimate service, expect false positives",CISA AA23-075A,2023-03 (advisory 'current as of' date),Low
+user_agent,"Mozilla/5.0 (Windows NT 6.1) AppleWebKit/587.38 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edge/91.0.864.37 Firefox/89.0 Gecko/20100101",User-agent string listed by the advisory for C2 POST requests; verify before alerting on it,CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+network_pattern,HTTP POST to C2 with randomised query-string parameter names; body is Base64 of AES-encrypted host and bot data,C2 check-in pattern described in the advisory,CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+tool,rclone,"Open-source cloud storage manager used to exfiltrate data; dual-use, expect false positives",CISA AA23-075A,2023-03 (advisory 'current as of' date),Low
+tool,MEGA / MEGAsync,"Public file-sharing and sync service used for exfiltration; dual-use, expect false positives",CISA AA23-075A,2023-03 (advisory 'current as of' date),Low
+tool,StealBit,"Custom exfiltration tool first used with LockBit 2.0; dual-use, expect false positives",CISA AA23-075A,2023-03 (advisory 'current as of' date),Low
+tool,ProcDump (Sysinternals),"Used to dump LSASS memory; dual-use, expect false positives",CISA AA23-075A,2023-03 (advisory 'current as of' date),Low
+tool,PsExec (Sysinternals),"Remote command execution; dual-use, expect false positives",CISA AA23-075A,2023-03 (advisory 'current as of' date),Low
+tool,Mimikatz,"Credential extraction; dual-use, expect false positives",CISA AA23-075A,2023-03 (advisory 'current as of' date),Low
+tool,Impacket,"Python network protocol toolkit; dual-use, expect false positives",CISA AA23-075A,2023-03 (advisory 'current as of' date),Low
+tool,SoftPerfect Network Scanner,"Network scanning; dual-use, expect false positives",CISA AA23-075A,2023-03 (advisory 'current as of' date),Low
+tool,Splashtop,"Remote-desktop software used for lateral movement; dual-use, expect false positives",CISA AA23-075A,2023-03 (advisory 'current as of' date),Low
+tool,Plink (PuTTY Link),"Automates SSH actions on Windows; dual-use, expect false positives",CISA AA23-075A,2023-03 (advisory 'current as of' date),Low
+tool,FileZilla,"FTP client used for C2 and transfer; dual-use, expect false positives",CISA AA23-075A,2023-03 (advisory 'current as of' date),Low
+tool,WinSCP,"SFTP client; dual-use, expect false positives",CISA AA23-075A,2023-03 (advisory 'current as of' date),Low
+tool,Chocolatey,"Windows package manager; dual-use, expect false positives",CISA AA23-075A,2023-03 (advisory 'current as of' date),Low
+tool,Ngrok,"Remote-access tool abused to bypass network protections; dual-use, expect false positives",CISA AA23-075A,2023-03 (advisory 'current as of' date),Low
+file_hash_md5,0a12b53d92f56d3dafb4e68083f94654,"Downloader; labels from the source: lockbit, powershell, obfus[cated]",ProvenData -> indicators,5/29/2023,High
+file_hash_md5,1319da1523ec2a67bda016c15334c195,"Labels from the source: lockbit, agentb, abtrojan. First seen after Operation Cronos, so possibly a later (4.0-era) build, not 3.0",ProvenData -> indicators,12/2/2024,High
+file_hash_md5,15796971d60f9d71ad162060f0f76a02,"Labels from the source: lockbit, udochka, yxfaittt. First seen after Operation Cronos, so possibly a later (4.0-era) build, not 3.0",ProvenData -> indicators,1/2/2025,High
+ip,20.12.23[.]50,"IP the source associates with LockBit 4.0 PowerShell activity; source page and date not recorded. Many 20.x addresses are shared cloud (Azure) space, so check before blocking",ProvenData -> indicators,Not recorded,Low
+command_line,powershell Get-ADComputer -filter * -Searchbase '%s' | Foreach-Object { Invoke-GPUpdate -computer $_.name -force -RandomDelayInMinutes 0 },Forces a Group Policy update on every computer in the AD domain so the malicious policy applies at once,CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+registry_key,"HKLM\SOFTWARE\Policies\Microsoft\Windows\System: GroupPolicyRefreshTimeDC, GroupPolicyRefreshTimeOffsetDC, GroupPolicyRefreshTime, GroupPolicyRefreshTimeOffset = 1",Shortens Group Policy refresh time so changes spread quickly,CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+registry_key,HKLM\SOFTWARE\Policies\Microsoft\Windows Defender\Real-Time Protection: DisableRealtimeMonitoring=1,Turns off Defender real-time monitoring,CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+network_pattern,POST <LockBit C2>/?7F6Da=u5a0TdP0&Aojq=&NtN1W=OuoaovMvrVJSmPNaA5&fckp9=FCYyT6b7kdyeEXywS8I8 HTTP/1.1,Example of the two HTTP POST check-in requests to C2; victim host and bot data are AES-encrypted and Base64-encoded,CISA AA23-075A,2023-03 (advisory 'current as of' date),Medium
+ransom_note_text,"Your data is stolen and encrypted. If you don't pay the ransom, the data will be published on our TOR darknet sites.",Opening of the LockBit 3.0 ransom note (extract); the note names LockBit 3.0,CISA AA23-075A,2023-03 (advisory 'current as of' date),High
