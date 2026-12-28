@@ -1,0 +1,149 @@
+{
+  "_index": ".ds-wazuh-findings-v5-system-activity-000001",
+  "_id": "Flbw4k2RlPtLJWCqizHL-A",
+  "_score": 1,
+  "_source": {
+    "process": {
+      "name": "sshd-session",
+      "pid": 3354
+    },
+    "@timestamp": "2026-12-24T04:42:50.105062244Z",
+    "related": {
+      "hosts": [
+        "epprod"
+      ],
+      "ip": [
+        "192.168.235.128"
+      ],
+      "user": [
+        "badguy"
+      ]
+    },
+    "host": {
+      "hostname": "epprod"
+    },
+    "wazuh": {
+      "cluster": {
+        "node": "node01",
+        "name": "wazuh"
+      },
+      "protocol": {
+        "location": "/var/log/auth.log",
+        "queue": 49
+      },
+      "agent": {
+        "host": {
+          "hostname": "epprod",
+          "os": {
+            "name": "Ubuntu",
+            "type": "linux",
+            "version": "26.04.1 LTS (Resolute Raccoon)",
+            "platform": "ubuntu"
+          },
+          "architecture": "x86_64"
+        },
+        "name": "ubuntu-endpoint",
+        "groups": [
+          "default"
+        ],
+        "id": "001",
+        "version": "v5.0.0"
+      },
+      "integration": {
+        "name": "system-auth",
+        "decoders": [
+          "decoder/core-wazuh-message/0",
+          "decoder/syslog/0",
+          "decoder/system-auth/0"
+        ],
+        "category": "system-activity"
+      },
+      "rule": {
+        "level": "low",
+        "compliance": {
+          "hipaa": [
+            "164.308(a)(5)(ii)(C)"
+          ],
+          "pci_dss": [
+            "10.2.1.4"
+          ],
+          "nis2": [
+            "IR-3.2"
+          ],
+          "gdpr": [
+            "Article 32",
+            "Article 33",
+            "Article 5"
+          ]
+        },
+        "mitre": {
+          "technique": {
+            "name": [
+              "Brute Force"
+            ],
+            "id": [
+              "T1110"
+            ]
+          },
+          "tactic": {
+            "name": [
+              "Credential Access"
+            ],
+            "id": [
+              "TA0006"
+            ]
+          }
+        },
+        "id": "1e487526-76e8-52c4-8741-0119d86dfda1",
+        "title": "Failed authentication attempt - badguy",
+        "tags": [
+          "low",
+          "normalized-authentication",
+          "attack.credential-access",
+          "attack.t1110"
+        ],
+        "status": "stable"
+      },
+      "event": {
+        "id": "a17c602d-7dee-4f0d-8147-a6317802c60a"
+      },
+      "space": {
+        "name": "standard"
+      }
+    },
+    "source": {
+      "address": "192.168.235.128",
+      "port": 43880,
+      "ip": "192.168.235.128"
+    },
+    "event": {
+      "reason": "Failed password",
+      "original": "2026-12-24T04:42:48.315997+00:00 epprod sshd-session[3354]: Failed password for invalid user badguy from 192.168.235.128 port 43880 ssh2",
+      "kind": "event",
+      "start": "2026-12-24T04:42:48.315Z",
+      "action": "authentication-failure",
+      "index": ".ds-wazuh-events-v5-system-activity-000001",
+      "category": [
+        "authentication"
+      ],
+      "type": [
+        "info"
+      ],
+      "dataset": "system-auth",
+      "doc_id": "GPQW77qyqTOzGKiiDJywUzRrQG8",
+      "outcome": "failure"
+    },
+    "message": "Failed password for invalid user badguy from 192.168.235.128 port 43880 ssh2",
+    "user": {
+      "name": "badguy"
+    }
+  },
+  "fields": {
+    "@timestamp": [
+      "2026-12-24T04:42:50.105062244Z"
+    ],
+    "event.start": [
+      "2026-12-24T04:42:48.315Z"
+    ]
+  }
+}

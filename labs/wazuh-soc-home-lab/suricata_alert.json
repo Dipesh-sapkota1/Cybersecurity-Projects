@@ -1,0 +1,189 @@
+{
+  "_index": ".ds-wazuh-findings-v5-security-000001",
+  "_id": "-0mI15fDA0lOtnktnBUM0A",
+  "_score": null,
+  "_source": {
+    "@timestamp": "2026-12-22T12:32:35.783594948Z",
+    "related": {
+      "ip": [
+        "192.168.235.128",
+        "192.168.235.131"
+      ]
+    },
+    "destination": {
+      "address": "192.168.235.131",
+      "port": 111,
+      "bytes": 0,
+      "ip": "192.168.235.131",
+      "packets": 0
+    },
+    "wazuh": {
+      "cluster": {
+        "node": "node01",
+        "name": "wazuh"
+      },
+      "protocol": {
+        "location": "/var/log/suricata/eve.json",
+        "queue": 49
+      },
+      "agent": {
+        "host": {
+          "hostname": "epprod",
+          "os": {
+            "name": "Ubuntu",
+            "type": "linux",
+            "version": "26.04.1 LTS (Resolute Raccoon)",
+            "platform": "ubuntu"
+          },
+          "architecture": "x86_64"
+        },
+        "name": "ubuntu-endpoint",
+        "groups": [
+          "default"
+        ],
+        "id": "001",
+        "version": "v5.0.0"
+      },
+      "integration": {
+        "name": "suricata",
+        "decoders": [
+          "decoder/core-wazuh-message/0",
+          "decoder/suricata/0"
+        ],
+        "category": "security"
+      },
+      "rule": {
+        "level": "medium",
+        "compliance": {
+          "iso_27001": [
+            "A.8.12",
+            "A.8.16"
+          ],
+          "pci_dss": [
+            "11.5.1",
+            "11.5.1.1"
+          ],
+          "tsc": [
+            "P6.3"
+          ],
+          "nist_800_171": [
+            "3.13.1"
+          ],
+          "fedramp": [
+            "SI-4(18)",
+            "SI-4(4)"
+          ],
+          "nist_800_53": [
+            "AC-23",
+            "SI-4(18)",
+            "SI-4(4)"
+          ],
+          "cmmc": [
+            "SC.L1-b.1.x",
+            "SC.L2-3.13.1"
+          ],
+          "gdpr": [
+            "Article 32",
+            "Article 33",
+            "Article 5"
+          ]
+        },
+        "mitre": {
+          "technique": {
+            "name": [
+              "Exfiltration Over C2 Channel",
+              "Exfiltration Over Alternative Protocol"
+            ],
+            "id": [
+              "T1041",
+              "T1048"
+            ]
+          },
+          "subtechnique": {
+            "name": [
+              "Exfiltration Over Symmetric Encrypted Non-C2 Protocol",
+              "Exfiltration Over Unencrypted Non-C2 Protocol"
+            ],
+            "id": [
+              "T1048.001",
+              "T1048.003"
+            ]
+          },
+          "tactic": {
+            "name": [
+              "Exfiltration"
+            ],
+            "id": [
+              "TA0010"
+            ]
+          }
+        },
+        "id": "b764e761-960f-57df-8483-448088162d33",
+        "title": "Suricata alert - Attempted information leak or exfiltration detected - LOCAL NMAP SYN Scan Detected",
+        "tags": [
+          "medium",
+          "suricata",
+          "attack.exfiltration",
+          "attack.t1041",
+          "attack.t1048",
+          "attack.t1048.001",
+          "attack.t1048.003"
+        ],
+        "status": "stable"
+      },
+      "event": {
+        "id": "2c5ca5bb-7446-4edb-8a4b-87759bb4f339"
+      },
+      "space": {
+        "name": "standard"
+      }
+    },
+    "rule": {
+      "name": "LOCAL NMAP SYN Scan Detected",
+      "id": "1000001",
+      "category": "Attempted Information Leak"
+    },
+    "source": {
+      "address": "192.168.235.128",
+      "port": 46075,
+      "bytes": 60,
+      "ip": "192.168.235.128",
+      "packets": 1
+    },
+    "event": {
+      "severity": 2,
+      "original": "{\"timestamp\":\"2026-12-22T12:32:25.205240+0000\",\"flow_id\":318550062036987,\"in_iface\":\"ens33\",\"event_type\":\"alert\",\"src_ip\":\"192.168.235.128\",\"src_port\":46075,\"dest_ip\":\"192.168.235.131\",\"dest_port\":111,\"proto\":\"TCP\",\"ip_v\":4,\"pkt_src\":\"wire/pcap\",\"alert\":{\"action\":\"allowed\",\"gid\":1,\"signature_id\":1000001,\"rev\":1,\"signature\":\"LOCAL NMAP SYN Scan Detected\",\"category\":\"Attempted Information Leak\",\"severity\":2},\"direction\":\"to_server\",\"flow\":{\"pkts_toserver\":1,\"pkts_toclient\":0,\"bytes_toserver\":60,\"bytes_toclient\":0,\"start\":\"2026-12-22T12:32:25.205240+0000\",\"src_ip\":\"192.168.235.128\",\"dest_ip\":\"192.168.235.131\",\"src_port\":46075,\"dest_port\":111}}",
+      "code": "alert",
+      "kind": "alert",
+      "start": "2026-12-22T12:32:25.205Z",
+      "action": "alert-triggered",
+      "index": ".ds-wazuh-events-v5-security-000001",
+      "category": [
+        "network",
+        "intrusion_detection"
+      ],
+      "type": [
+        "allowed"
+      ],
+      "doc_id": "GPOTaRUH5nOT_gYai_BbdgQsNNE",
+      "outcome": "success"
+    },
+    "message": "Attempted Information Leak",
+    "network": {
+      "bytes": 60,
+      "transport": "tcp",
+      "packets": 1
+    }
+  },
+  "fields": {
+    "@timestamp": [
+      "2026-12-22T12:32:35.783594948Z"
+    ],
+    "event.start": [
+      "2026-12-22T12:32:25.205Z"
+    ]
+  },
+  "sort": [
+    1797942755783595000
+  ]
+}

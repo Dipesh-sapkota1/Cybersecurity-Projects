@@ -1,0 +1,716 @@
+{
+  "name": "LockBit 3.0 (AA23-075A) - ATT&CK mapping",
+  "versions": {
+    "attack": "20",
+    "navigator": "5.3.2",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "21 techniques used by LockBit 3.0, mapped from CISA/FBI/MS-ISAC advisory AA23-075A (ATT&CK v12) and shown in ATT&CK v20 tactics. Colour = confidence: High = CISA plus a second source; Medium = CISA plus MITRE S1202 only; Low = CISA only. The second source may derive from CISA, so High means corroborated, not independently proven.",
+  "filters": {
+    "platforms": [
+      "Windows",
+      "IaaS",
+      "Linux",
+      "macOS",
+      "SaaS",
+      "ESXi",
+      "Network Devices",
+      "PRE",
+      "Containers",
+      "Office Suite",
+      "Identity Provider"
+    ]
+  },
+  "sorting": 0,
+  "layout": {
+    "layout": "side",
+    "aggregateFunction": "average",
+    "showID": true,
+    "showName": true,
+    "showAggregateScores": false,
+    "countUnscored": false,
+    "expandedSubtechniques": "annotated"
+  },
+  "hideDisabled": false,
+  "techniques": [
+    {
+      "techniqueID": "T1133",
+      "tactic": "initial-access",
+      "color": "#1f4e9c",
+      "comment": "[High confidence] Exposed RDP used to enter victim networks\nEvidence: CISA + vendor\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "High"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA + vendor"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1133",
+      "tactic": "persistence",
+      "color": "#1f4e9c",
+      "comment": "[High confidence] Exposed RDP used to enter victim networks\nEvidence: CISA + vendor\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "High"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA + vendor"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1078",
+      "tactic": "initial-access",
+      "color": "#1f4e9c",
+      "comment": "[High confidence] Existing accounts abused; hardcoded or compromised local admin credentials reused to spread\nEvidence: CISA + vendor; MITRE (.003)\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "High"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA + vendor; MITRE (.003)"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1078",
+      "tactic": "persistence",
+      "color": "#1f4e9c",
+      "comment": "[High confidence] Existing accounts abused; hardcoded or compromised local admin credentials reused to spread\nEvidence: CISA + vendor; MITRE (.003)\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "High"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA + vendor; MITRE (.003)"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1078",
+      "tactic": "privilege-escalation",
+      "color": "#1f4e9c",
+      "comment": "[High confidence] Existing accounts abused; hardcoded or compromised local admin credentials reused to spread\nEvidence: CISA + vendor; MITRE (.003)\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "High"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA + vendor; MITRE (.003)"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1078",
+      "tactic": "stealth",
+      "color": "#1f4e9c",
+      "comment": "[High confidence] Existing accounts abused; hardcoded or compromised local admin credentials reused to spread\nEvidence: CISA + vendor; MITRE (.003)\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "High"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA + vendor; MITRE (.003)"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1190",
+      "tactic": "initial-access",
+      "color": "#1f4e9c",
+      "comment": "[High confidence] Flaws in internet-facing systems exploited\nEvidence: CISA + vendor\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "High"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA + vendor"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1072",
+      "tactic": "execution",
+      "color": "#1f4e9c",
+      "comment": "[High confidence] Chocolatey package manager used\nEvidence: CISA + vendor\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "High"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA + vendor"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1072",
+      "tactic": "lateral-movement",
+      "color": "#1f4e9c",
+      "comment": "[High confidence] Chocolatey package manager used\nEvidence: CISA + vendor\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "High"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA + vendor"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1547",
+      "tactic": "persistence",
+      "color": "#1f4e9c",
+      "comment": "[High confidence] Automatic logon enabled through Winlogon registry values\nEvidence: CISA + vendor; MITRE (.004)\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "High"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA + vendor; MITRE (.004)"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1547",
+      "tactic": "privilege-escalation",
+      "color": "#1f4e9c",
+      "comment": "[High confidence] Automatic logon enabled through Winlogon registry values\nEvidence: CISA + vendor; MITRE (.004)\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "High"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA + vendor; MITRE (.004)"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1480.001",
+      "tactic": "stealth",
+      "color": "#1f4e9c",
+      "comment": "[High confidence] Payload only decrypts and runs with the correct password argument\nEvidence: CISA + vendor; MITRE (T1480)\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "High"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA + vendor; MITRE (T1480)"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1027",
+      "tactic": "stealth",
+      "color": "#6fa8dc",
+      "comment": "[Medium confidence] Packed, encrypted payload; encrypted host data sent to C2\nEvidence: CISA + MITRE (.002, .013)\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "Medium"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA + MITRE (.002, .013)"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1070.004",
+      "tactic": "stealth",
+      "color": "#6fa8dc",
+      "comment": "[Medium confidence] Deletes itself from disk after running\nEvidence: CISA + MITRE\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "Medium"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA + MITRE"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1003.001",
+      "tactic": "credential-access",
+      "color": "#cfe2f3",
+      "comment": "[Low confidence] ProcDump used to dump LSASS\nEvidence: CISA only\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "Low"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA only"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1082",
+      "tactic": "discovery",
+      "color": "#6fa8dc",
+      "comment": "[Medium confidence] Enumerates hostname, domain, drives, shares, external storage\nEvidence: CISA + MITRE\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "Medium"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA + MITRE"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1614.001",
+      "tactic": "discovery",
+      "color": "#6fa8dc",
+      "comment": "[Medium confidence] Skips hosts whose language is on an exclusion list\nEvidence: CISA + MITRE\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "Medium"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA + MITRE"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1046",
+      "tactic": "discovery",
+      "color": "#cfe2f3",
+      "comment": "[Low confidence] SoftPerfect Network Scanner used to map networks\nEvidence: CISA only\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "Low"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA only"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1021.001",
+      "tactic": "lateral-movement",
+      "color": "#cfe2f3",
+      "comment": "[Low confidence] Splashtop remote-desktop software used (MITRE lists SMB, T1021.002, instead)\nEvidence: CISA only\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "Low"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA only"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1071.002",
+      "tactic": "command-and-control",
+      "color": "#cfe2f3",
+      "comment": "[Low confidence] FileZilla used for C2\nEvidence: CISA only\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "Low"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA only"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1572",
+      "tactic": "command-and-control",
+      "color": "#cfe2f3",
+      "comment": "[Low confidence] Plink used to automate SSH\nEvidence: CISA only\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "Low"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA only"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1567",
+      "tactic": "exfiltration",
+      "color": "#1f4e9c",
+      "comment": "[High confidence] Public file-sharing services used to exfiltrate data before encryption\nEvidence: CISA + vendor\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "High"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA + vendor"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1567.002",
+      "tactic": "exfiltration",
+      "color": "#1f4e9c",
+      "comment": "[High confidence] StealBit, rclone and MEGA used to steal data before encryption\nEvidence: CISA + vendor\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "High"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA + vendor"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1486",
+      "tactic": "impact",
+      "color": "#1f4e9c",
+      "comment": "[High confidence] Encrypts local and remote data, skipping core system files\nEvidence: CISA + vendor; MITRE\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "High"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA + vendor; MITRE"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1490",
+      "tactic": "impact",
+      "color": "#1f4e9c",
+      "comment": "[High confidence] Deletes volume shadow copies through WMI\nEvidence: CISA + vendor; MITRE\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "High"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA + vendor; MITRE"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1489",
+      "tactic": "impact",
+      "color": "#6fa8dc",
+      "comment": "[Medium confidence] Stops security, backup and database services and processes\nEvidence: CISA + MITRE\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "Medium"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA + MITRE"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1485",
+      "tactic": "impact",
+      "color": "#cfe2f3",
+      "comment": "[Low confidence] Deletes log files and empties the recycle bin\nEvidence: CISA only\nSource: https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a",
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "confidence",
+          "value": "Low"
+        },
+        {
+          "name": "evidence",
+          "value": "CISA only"
+        }
+      ],
+      "links": [
+        {
+          "label": "CISA AA23-075A",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
+        }
+      ],
+      "showSubtechniques": false
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#ff6666ff",
+      "#ffe766ff",
+      "#8ec843ff"
+    ],
+    "minValue": 0,
+    "maxValue": 100
+  },
+  "legendItems": [
+    {
+      "label": "High: CISA + second source",
+      "color": "#1f4e9c"
+    },
+    {
+      "label": "Medium: CISA + MITRE S1202",
+      "color": "#6fa8dc"
+    },
+    {
+      "label": "Low: CISA only",
+      "color": "#cfe2f3"
+    }
+  ],
+  "metadata": [],
+  "links": [],
+  "showTacticRowBackground": false,
+  "tacticRowBackground": "#dddddd",
+  "selectTechniquesAcrossTactics": true,
+  "selectSubtechniquesWithParent": false,
+  "selectVisibleTechniques": false
+}

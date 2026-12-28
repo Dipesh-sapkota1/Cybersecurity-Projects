@@ -1,0 +1,13 @@
+﻿Timestamp,"	Dec 24, 2026 @ 10:27:50.105062244"
+wazuh.agent.name,"	ubuntu-endpoint"
+ wazuh.rule.id,"	1e487526-76e8-52c4-8741-0119d86dfda1"
+wazuh.rule.level,"	low"
+wazuh.rule.title,
+"wazuh.rule.mitre.technique.id
+","	T1110"
+"source.address
+","	192.168.235.128"
+"host.hostname
+",epprod
+"event.original
+",2026-12-24T04:42:48.315997+00:00 epprod sshd-session[3354]: Failed password for invalid user badguy from 192.168.235.128 port 43880 ssh2
