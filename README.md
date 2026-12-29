@@ -5,11 +5,7 @@
 **Junior security analyst focused on blue team operations, threat detection, and incident response.**
 
 [![Projects](https://img.shields.io/badge/Projects-5-0d1117?style=for-the-badge&labelColor=238636&color=0d1117)](.)
-<<<<<<< HEAD
 [![Labs](https://img.shields.io/badge/Labs-2-0d1117?style=for-the-badge&labelColor=f0883e&color=0d1117)](.)
-=======
-[![Labs](https://img.shields.io/badge/Labs-1-0d1117?style=for-the-badge&labelColor=f0883e&color=0d1117)](.)
->>>>>>> e21b33947f910d94d1f3bd5d281d7942720bc67e
 [![Domains](https://img.shields.io/badge/Domains-6-0d1117?style=for-the-badge&labelColor=1f6feb&color=0d1117)](.)
 [![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-Referenced-0d1117?style=for-the-badge&labelColor=da3633&color=0d1117)](https://attack.mitre.org/)
 [![NIST](https://img.shields.io/badge/NIST%20Frameworks-Referenced-0d1117?style=for-the-badge&labelColor=8957e5&color=0d1117)](https://www.nist.gov/cyberframework)
@@ -54,11 +50,7 @@ I document everything as if it were a real investigation - because the habit mat
 | **Threat Intelligence** | Threat actor research, MITRE ATT&CK mapping, Navigator layers, IOC curation and confidence rating, intelligence reporting |
 | **OSINT** | Passive recon, IP/domain pivoting, threat intel enrichment |
 | **Malware Analysis** | Static analysis, dynamic sandbox analysis |
-<<<<<<< HEAD
 | **Scripting & Automation** | Python (`re`, `requests`), Bash - log parsing, API enrichment, IOC extraction, automated reporting |
-=======
-| **Scripting & Automation** | Python (`re`, `requests`), Bash — log parsing, API enrichment, IOC extraction, automated reporting |
->>>>>>> e21b33947f910d94d1f3bd5d281d7942720bc67e
 | **Reporting** | Case documentation, executive summaries, IOC tables |
 
 ---
@@ -70,11 +62,7 @@ I document everything as if it were a real investigation - because the habit mat
 | **SIEM & Log Management** | Splunk, Elastic Stack (ELK), Wazuh |
 | **Network Analysis** | Wireshark, Zeek, Suricata, tcpdump |
 | **Endpoint & Forensics** | Volatility, Autopsy, FTK Imager, Sysinternals Suite (Sysmon, ProcDump) |
-<<<<<<< HEAD
 | **Attack Simulation** | Atomic Red Team, Evil-WinRM, Hydra |
-=======
-| **Attack Simulation** | Atomic Red Team, Evil-WinRM |
->>>>>>> e21b33947f910d94d1f3bd5d281d7942720bc67e
 | **Threat Intel** | VirusTotal, AlienVault OTX, AbuseIPDB, MISP, Shodan, MITRE ATT&CK Navigator |
 | **Vulnerability & Scanning** | Nmap, Nessus, OpenVAS |
 | **Web Application Testing** | DVWA |
@@ -141,11 +129,7 @@ A phishing email led a victim to a spoofed Adobe installer page that abused the 
 <tr>
 <td width="60%">
 
-<<<<<<< HEAD
 #### [LockBit 3.0 - Ransomware Threat Intelligence Report](./projects/lockbit3-threat-intel-report/)
-=======
-#### [LockBit 3.0 — Ransomware Threat Intelligence Report](./projects/lockbit3-threat-intel-report/)
->>>>>>> e21b33947f910d94d1f3bd5d281d7942720bc67e
 
 Researched the LockBit 3.0 (LockBit Black) ransomware-as-a-service operation from public sources, mapped 21 techniques from the joint FBI/CISA advisory to MITRE ATT&CK with source-based confidence ratings, curated 64 indicators of compromise, and wrote a 2-page threat intelligence report with detection and mitigation recommendations.
 
@@ -171,15 +155,9 @@ Researched the LockBit 3.0 (LockBit Black) ransomware-as-a-service operation fro
 <tr>
 <td width="60%">
 
-<<<<<<< HEAD
 #### [DVWA - SQL Injection & Reflected XSS Exploitation](./projects/dvwa-sqli-xss/)
 
 Exploited SQL injection and reflected XSS in a local DVWA instance at low and medium security - extracting user password hashes with UNION-based injection and session cookies with script injection - then read the backend code to show how each medium-level defence can be bypassed, and documented impact, remediation and CVSS severity for both.
-=======
-#### [DVWA — SQL Injection & Reflected XSS Exploitation](./projects/dvwa-sqli-xss/)
-
-Exploited SQL injection and reflected XSS in a local DVWA instance at low and medium security — extracting user password hashes with UNION-based injection and session cookies with script injection — then read the backend code to show how each medium-level defence can be bypassed, and documented impact, remediation and CVSS severity for both.
->>>>>>> e21b33947f910d94d1f3bd5d281d7942720bc67e
 
 **Artifacts:** SQL Injection Report · Reflected XSS Report · Annotated Screenshots · Remediation Notes
 
@@ -203,15 +181,9 @@ Exploited SQL injection and reflected XSS in a local DVWA instance at low and me
 <tr>
 <td width="60%">
 
-<<<<<<< HEAD
 #### [Nmap SYN Scan Detection - Network Reconnaissance Investigation](./projects/nmap-synscan-detection/)
 
 Captured and manually triaged a TCP SYN scan against a lab target at the packet level - no IDS/IPS deployed - fingerprinting the scan via TCP flag behavior and timing, cross-validating findings against Nmap tool output, and documenting the results as a SOC incident report.
-=======
-#### [Nmap SYN Scan Detection — Network Reconnaissance Investigation](./projects/nmap-synscan-detection/)
-
-Captured and manually triaged a TCP SYN scan against a lab target at the packet level — no IDS/IPS deployed — fingerprinting the scan via TCP flag behavior and timing, cross-validating findings against Nmap tool output, and documenting the results as a SOC incident report.
->>>>>>> e21b33947f910d94d1f3bd5d281d7942720bc67e
 
 **Artifacts:** Packet Capture (.pcap) · Nmap Output · SOC Incident Report
 
@@ -235,11 +207,7 @@ Captured and manually triaged a TCP SYN scan against a lab target at the packet 
 <tr>
 <td width="60%">
 
-<<<<<<< HEAD
 #### [Automated Log Analyzer - Python Log Parsing & AbuseIPDB Enrichment](./tools/log_analyzer/)
-=======
-#### [Automated Log Analyzer — Python Log Parsing & AbuseIPDB Enrichment](./tools/log_analyzer/)
->>>>>>> e21b33947f910d94d1f3bd5d281d7942720bc67e
 
 A Python tool that parses web server access logs with regex, profiles every client IP by request volume, paths, and status codes, enriches busy IPs against the AbuseIPDB API, and writes a `MALICIOUS` / `CLEAN` verdict report in CSV and JSON. Includes an offline demo mode that simulates threat intel responses to show normal vs. malicious output.
 
@@ -328,17 +296,10 @@ Built a self-hosted Wazuh 5.0.0 SIEM across three VMware VMs, integrated Suricat
 
 | Framework | Applied In |
 |---|---|
-<<<<<<< HEAD
 | [OWASP](https://owasp.org) | DVWA - SQL Injection & Reflected XSS Exploitation |
 | [MITRE ATT&CK](https://attack.mitre.org/) | Emotet Epoch 4 - App Installer Phishing Investigation; LockBit 3.0 - Ransomware Threat Intelligence Report (21 techniques); SOC Home Lab (T1021.006, T1003.001); Nmap SYN Scan Detection (T1046); Wazuh SOC Home Lab (T1041, T1048, T1110) |
 <!-- | [NIST Cybersecurity Framework (CSF)](https://www.nist.gov/cyberframework) | [Project name(s)] |
 | [NIST SP 800-61 Rev. 2](https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final) - Incident Handling | Emotet Epoch 4 - App Installer Phishing Investigation |
-=======
-| [OWASP](https://owasp.org) | DVWA — SQL Injection & Reflected XSS Exploitation |
-| [MITRE ATT&CK](https://attack.mitre.org/) | Emotet Epoch 4 — App Installer Phishing Investigation; LockBit 3.0 — Ransomware Threat Intelligence Report (21 techniques); SOC Home Lab (T1021.006, T1003.001); Nmap SYN Scan Detection (T1046) |
-<!-- | [NIST Cybersecurity Framework (CSF)](https://www.nist.gov/cyberframework) | [Project name(s)] |
-| [NIST SP 800-61 Rev. 2](https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final) — Incident Handling | Emotet Epoch 4 — App Installer Phishing Investigation |
->>>>>>> e21b33947f910d94d1f3bd5d281d7942720bc67e
 | [CIS Controls v8](https://www.cisecurity.org/controls/) | [Project name(s)] | -->
 
 ---
@@ -403,11 +364,7 @@ Every project, lab, and tool directory contains its own `readme.md` that explain
 - The framework or methodology applied
 - A guide to reading the files in that directory
 
-<<<<<<< HEAD
 **Projects** are investigation-style deliverables (e.g. incident analysis from provided evidence). **Labs** are infrastructure-build exercises - standing up tooling, instrumenting systems, and building detection from scratch. **Tools** are standalone scripts that automate analyst workflows (see `tools/log_analyzer/`).
-=======
-**Projects** are investigation-style deliverables (e.g. incident analysis from provided evidence). **Labs** are infrastructure-build exercises — standing up tooling, instrumenting systems, and building detection from scratch. **Tools** are standalone scripts that automate analyst workflows (see `tools/log_analyzer/`).
->>>>>>> e21b33947f910d94d1f3bd5d281d7942720bc67e
 
 ---
 
